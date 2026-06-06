@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Video - VideoHub</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#0a0a0a;color:#fff;font-family:'Segoe UI',sans-serif;}
+.header{background:#111;padding:12px 15px;display:flex;align-items:center;gap:10px;border-bottom:2px solid #7c3aed;}
+.back{color:#7c3aed;text-decoration:none;font-size:20px;}
+.header h1{color:#fff;font-size:16px;}
+.container{max-width:500px;margin:0 auto;padding:15px;}
+.content-head{text-align:center;padding:15px 0 10px;}
+.content-head h2{font-size:20px;color:#fff;}
+.content-head p{color:#aaa;font-size:13px;margin-top:3px;}
+.tabs{display:flex;background:#222;border-radius:25px;margin:15px 0;overflow:hidden;}
+.tab{flex:1;padding:10px;text-align:center;color:#aaa;cursor:pointer;border:none;background:none;font-size:14px;}
+.tab.active{background:#7c3aed;color:#fff;border-radius:25px;}
+.video-box{background:#111;border-radius:10px;overflow:hidden;margin-bottom:10px;}
+.video-box iframe{width:100%;height:220px;border:none;display:block;}
+.video-label{color:#aaa;font-size:12px;padding:8px 10px;}
+.btn-open{display:flex;align-items:center;justify-content:center;gap:8px;background:#3b82f6;color:#fff;padding:14px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:15px;margin-bottom:10px;margin-top:15px;}
+.btn-download{display:flex;align-items:center;justify-content:center;gap:8px;background:#10b981;color:#fff;padding:14px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:15px;}
+</style>
+</head>
+<body>
+<div class="header">
+  <a class="back" href="index.html">←</a>
+  <h1>VideoHub</h1>
+</div>
+<div class="container">
+  <div class="content-head">
+    <h2>Your Content is Ready!</h2>
+    <p>Watch &amp; Download | HD Quality</p>
+  </div>
+  <div class="tabs">
+    <button class="tab active">Videos</button>
+    <button class="tab">Images</button>
+  </div>
+  <div class="video-box">
+    <iframe src="https://drive.google.com/file/d/1PVfHF0Zyq6wxKW1bvVh7jVDJsuVgXAdm/preview" allowfullscreen></iframe>
+    <div class="video-label">Video 1</div>
+  </div>
+  <a class="btn-open" href="https://drive.google.com/file/d/1PVfHF0Zyq6wxKW1bvVh7jVDJsuVgXAdm/view" target="_blank">↗️ Open Your Video</a>
+  <a class="btn-download" href="https://drive.google.com/uc?export=download&id=1PVfHF0Zyq6wxKW1bvVh7jVDJsuVgXAdm">⬇ Download Video</a>
+</div>
+</body>
+</html>
